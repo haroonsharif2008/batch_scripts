@@ -1,0 +1,4 @@
+read -p "Please enetr your name:" name
+read -p "Please enter your environment:" env
+echo "User $name is working on $env Environment"
+
